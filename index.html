@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mini Focus Timer</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="timer.js" defer></script>
+</head>
+<body>
+  <main class="card">
+    <p class="eyebrow">MAKE TIME FOR WHAT MATTERS</p>
+    <h1>Mini Focus Timer</h1>
+    <p id="mode">Focus session</p>
+    <div class="presets" aria-label="Timer presets">
+      <button data-minutes="25" data-mode="Focus session" aria-pressed="true">25 min</button>
+      <button data-minutes="5" data-mode="Short break" aria-pressed="false">5 min</button>
+      <button data-minutes="15" data-mode="Long break" aria-pressed="false">15 min</button>
+    </div>
+    <p id="clock" role="timer" aria-label="Time remaining">25:00</p>
+    <div class="controls">
+      <button id="start" class="primary">Start</button>
+      <button id="reset">Reset</button>
+    </div>
+    <p id="status" role="status">Ready when you are.</p>
+  </main>
+</body>
+</html>

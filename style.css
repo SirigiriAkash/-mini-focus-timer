@@ -1,0 +1,14 @@
+:root { color-scheme: dark; font-family: system-ui, sans-serif; background: #101520; color: #edf2ff; }
+* { box-sizing: border-box; }
+body { min-height: 100vh; margin: 0; display: grid; place-items: center; padding: 20px; }
+.card { width: min(100%, 460px); text-align: center; padding: 36px 24px; border: 1px solid #35415b; border-radius: 24px; background: #1a2335; box-shadow: 0 20px 80px #0005; }
+.eyebrow { font-size: .72rem; letter-spacing: .16em; color: #9bb0d0; }
+h1 { font-size: clamp(1.6rem, 6vw, 2.2rem); margin: 12px 0; }
+#mode, #status { color: #b7c6df; }
+#clock { font-size: clamp(3.6rem, 15vw, 6rem); font-weight: 750; font-variant-numeric: tabular-nums; margin: 26px 0; }
+.presets, .controls { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; }
+button { font: inherit; cursor: pointer; border-radius: 10px; padding: 10px 16px; border: 1px solid #536782; background: #26344a; color: inherit; }
+button:hover { background: #364b67; }
+button:focus-visible { outline: 3px solid #b6f2d7; outline-offset: 3px; }
+button[aria-pressed="true"], .primary { background: #a3efd0; color: #102820; border-color: #a3efd0; font-weight: 650; }
+.primary:hover, button[aria-pressed="true"]:hover { background: #d0ffec; }
